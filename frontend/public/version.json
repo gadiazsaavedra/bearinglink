@@ -1,0 +1,6 @@
+{
+  "version": "1.0.1",
+  "buildDate": "2025-08-04",
+  "buildNumber": 2,
+  "releaseNotes": "Mejorado paginado con memoria localStorage"
+}
